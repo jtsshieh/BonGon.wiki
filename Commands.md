@@ -79,7 +79,7 @@ Category: Other
 ### Play
 Description: Search for a song or provide a link and the bot will play it.
 
-Usage: play <text:ytlink/text:ytsearch>
+Usage: play \<text:ytlink/text:ytsearch>
 
 Permlevel: 0
 
@@ -112,7 +112,7 @@ Category: Music
 ### Reload
 Description: Reloads other commands/functions.
 
-Usage: reload <type:args[0]> <name:name>
+Usage: reload \<type:args[0]> <name:name>
 
 Permlevel: 11
 
