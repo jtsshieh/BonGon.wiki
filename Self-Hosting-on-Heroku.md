@@ -7,6 +7,10 @@ _1. Discord bot token_
 
 _2. Google API key_
 
+_3. Retrieving the source_
+
+_4. Getting into Heroku and configuring it_
+
 ***
 
 ### Getting a Discord bot token
@@ -56,13 +60,13 @@ Next up is to configure FFMPEG.We can do that using buildpacks. Scroll all the w
 
 That's all to it for the settings page
 
-The next step is to give Heroku the code. To do that, go to the Deploy tab. Then under Deployment method, click on Github. Heroku will ask you to authenticate with GitHub. Once that is all done, add the repository name. The default is **BonGon** but if you changed it then input that. Then push the enter key and you should be good. Last, click enable automatic deploys and the bot should be running!!
+The next step is to give Heroku the code. To do that, go to the Deploy tab. Then under Deployment method, click on Github. Heroku will ask you to authenticate with GitHub. Once that is all done, add the repository name. The default is **BonGon** but if you changed it then input that. Then push the enter key and you should be good. Last, click `enable automatic deploys` and the bot should be running!!
 
 Now one last thing to do is to disable the web dyno. Go to the overview tab and click configure dynos.
 
 ![](https://image.prntscr.com/image/Po13xmlVSpO0CjNC3DCM1w.png)
 
-Then Click the pencil icon right next to the web one and turn it off. Thats it!!
+Then Click the pencil icon right next to the web one and turn it off. That's it!!
 
 ***
 
