@@ -90,7 +90,7 @@ Category: 'Music
 ### Purge
 Description: Deletes many msgs quickly
 
-Usage: purge (user:mention) <number:msgs>
+Usage: purge (user:mention) \<number:msgs>
 
 Permlevel: 5
 
@@ -112,7 +112,7 @@ Category: Music
 ### Reload
 Description: Reloads other commands/functions.
 
-Usage: reload \<type:args[0]> <name:name>
+Usage: reload \<type:args[0]> \<name:name>
 
 Permlevel: 11
 
