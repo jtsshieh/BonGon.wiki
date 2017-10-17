@@ -25,7 +25,7 @@ Then, click Create a bot user. In the area below, you should find _click to reve
 
 Getting a Google API key requires you to have a google account. If you don't have one, sign up for one. This key will make searching youtube work. Without this, the bot will error.
 
-When you have your google account, go to [https://console.developers.google.com/](this page). That will bring you to the Google API Console. From there, create a project and enable the **YouTube Data API v3**.
+When you have your google account, go to [https://console.developers.google.com/](this page) That will bring you to the Google API Console. From there, create a project and enable the **YouTube Data API v3**.
 
 ![](https://image.prntscr.com/image/LUUsF91MTc2YjqQ9Xs5xzA.png)
 
@@ -58,10 +58,17 @@ That's all to it for the settings page
 
 The next step is to give Heroku the code. To do that, go to the Deploy tab. Then under Deployment method, click on Github. Heroku will ask you to authenticate with GitHub. Once that is all done, add the repository name. The default is **BonGon** but if you changed it then input that. Then push the enter key and you should be good. Last, click enable automatic deploys and the bot should be running!!
 
+Now one last thing to do is to disable the web dyno. Go to the overview tab and click configure dynos.
+
+![](https://image.prntscr.com/image/Po13xmlVSpO0CjNC3DCM1w.png)
+
+Then Click the pencil icon right next to the web one and turn it off. Thats it!!
+
 ***
 
 I hope your bot was able to run and if it didn't, feel free to DM me a message on Discord. My tag is **jtsshieh#6424**
 This pretty much wraps up this tutorial! Hope you enjoyed it
+
 
 ***
 
