@@ -78,8 +78,11 @@ Category: Other
 
 ### Play
 Description: Search for a song or provide a link and the bot will play it.
+
 Usage: play <text:ytlink/text:ytsearch>
+
 Permlevel: 0
+
 Category: 'Music
 
 ***
