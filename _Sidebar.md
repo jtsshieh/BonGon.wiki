@@ -1,3 +1,7 @@
+### General Help
+
+[Commands](https://github.com/jtsshieh/BonGon/wiki/Commands)
+
 ### Creating your own ...
 
 [Creating your own Commands](https://github.com/jtsshieh/BonGon/wiki/Creating-your-own-Commands)
