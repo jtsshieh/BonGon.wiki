@@ -1,5 +1,5 @@
-# **Self-hosting in a terminal**
-## Self-hosting on your own computer is simple with BonGon. If you are on windows, you would have a nice .bat file that I created to run the bot called `startbot.bat`. Other than that, the fundementals are layed out below in a list. Those are all the things you'd need to do to self host on your own machine.
+# **Self-hosting in a Terminal**
+## Self-hosting on your own computer is simple with BonGon. If you are on windows, you would have a nice .bat file that I created to run the bot called `startbot.bat`. Other than that, the fundamentals are laid out below in a list. Those are all the things you'd need to do to self-host on your own machine.
 
 ***
 
