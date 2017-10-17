@@ -23,8 +23,11 @@
 
 ### About
 Description: Displays the about page
+
 Usage: about
+
 Permlevel: 0
+
 Category: Other
 
 ***
