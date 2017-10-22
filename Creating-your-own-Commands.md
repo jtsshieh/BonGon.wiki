@@ -52,7 +52,7 @@ First, replace `name` with the name of the command. Must match the name of the f
 
 Setting up the area to code is not too hard. First, paste this at the top of your file.
 ```js
-exports.run = (bot, msg, args, prefix) => {
+exports.run = async (bot, msg, args, prefix) => {
 
 };
 ```
