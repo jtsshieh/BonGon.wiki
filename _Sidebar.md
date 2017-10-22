@@ -8,6 +8,8 @@
 
 [Creating your own Functions](https://github.com/jtsshieh/BonGon/wiki/Creating-your-own-Functions)
 
+[Creating your own Handlers for events](https://github.com/jtsshieh/BonGon/wiki/Creating-your-own-Handlers-for-events)
+
 ### Self Hosting ...
 
 [Self Hosting in a Terminal](https://github.com/jtsshieh/BonGon/wiki/Self-Hosting-in-a-Terminal)
