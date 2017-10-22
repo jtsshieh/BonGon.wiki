@@ -17,7 +17,6 @@
 |shutdown| Shutdowns the bot|
 |skip| Adds a vote to skip the song (Music)|
 |stop| Stops the music, and clears the queue (Music)|
-|volume| Allows you to change or view the volume (Music)|
 
 ***
 
@@ -157,17 +156,6 @@ Category: Music
 Description: Stops the music, and clears the queue.
 
 Usage: stop
-
-Permlevel: 0
-
-Category: Music
-
-***
-
-### Volume
-Description: Allows you to change or view the volume
-
-Usage: volume (number 0-100:Volume level)
 
 Permlevel: 0
 
